@@ -5,3 +5,12 @@ frames/
 *.m4v
 node_modules/
 .DS_Store
+# personal company documents — never publish
+company/
+# local build/draft artifacts, not part of the published static site
+.wrangler/
+pages/
+landing-page/
+test.png
+__pycache__/
+*.pyc
